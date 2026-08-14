@@ -1,0 +1,7 @@
+{
+  "name": "psicologas-landings",
+  "private": true,
+  "scripts": {
+    "build": "echo 'static sites'"
+  }
+}
